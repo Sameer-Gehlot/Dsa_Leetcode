@@ -38,6 +38,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -129,6 +130,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Hash Table
