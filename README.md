@@ -115,6 +115,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -317,6 +318,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
