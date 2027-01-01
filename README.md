@@ -248,6 +248,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -587,4 +588,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sameer-Gehlot/Dsa_Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
